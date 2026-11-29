@@ -109,9 +109,23 @@ function renderHeader() {
 // -------------------------------------------------------
 function renderFooter() {
   const basePath = window.location.pathname.split('/').filter(Boolean).length > 1 ? '../' : '';
+  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  const arrow = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`;
+  // Sign-off block — hidden on the contact page, where it would repeat itself
+  const cta = currentPage === 'contact.html' ? '' : `
+        <div class="footer-cta">
+          <div>
+            <p class="footer-cta__kicker">Board &amp; advisory</p>
+            <p class="footer-cta__line">If there's alignment, <em>I'm happy to talk.</em></p>
+          </div>
+          <div class="footer-cta__actions">
+            <a href="${basePath}contact.html" class="btn btn--brass">Get in touch ${arrow}</a>
+            <a href="mailto:${SITE.email}" class="footer-cta__email">${SITE.email}</a>
+          </div>
+        </div>`;
   return `
-    <footer class="site-footer" role="contentinfo">
-      <div class="container">
+    <footer class="site-footer ink-grain" role="contentinfo">
+      <div class="container">${cta}
         <div class="footer-inner">
           <div class="footer-brand">
             <span class="footer-brand__name">${SITE.name}</span>
@@ -227,6 +241,67 @@ function initScrollHeader() {
 }
 
 // -------------------------------------------------------
+// HEADER OVER INK MASTHEAD
+// Pages that open with a dark masthead (.hero / .page-hero)
+// get a transparent, light-on-dark header until the
+// masthead has scrolled away.
+// -------------------------------------------------------
+function initInkHeader() {
+  const header = document.querySelector('.site-header');
+  const masthead = document.querySelector('.hero, .page-hero');
+  if (!header || !masthead) return;
+  const update = () => {
+    const onInk = window.scrollY < masthead.offsetHeight - header.offsetHeight;
+    header.classList.toggle('site-header--on-ink', onInk);
+  };
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update, { passive: true });
+}
+
+// -------------------------------------------------------
+// READING PROGRESS (article pages only)
+// -------------------------------------------------------
+function initReadProgress() {
+  const article = document.querySelector('.article-view__body');
+  if (!article) return;
+  const bar = document.createElement('div');
+  bar.className = 'read-progress';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  const update = () => {
+    const rect = article.getBoundingClientRect();
+    const total = rect.height - window.innerHeight * 0.6;
+    const done = Math.min(Math.max(-rect.top + window.innerHeight * 0.2, 0), Math.max(total, 1));
+    bar.style.transform = `scaleX(${done / Math.max(total, 1)})`;
+  };
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update, { passive: true });
+}
+
+// -------------------------------------------------------
+// LENS FILTER (Thinking page)
+// Buttons with data-lens="all|Operator|Director|Investor"
+// filter .article-card-link items by their category label.
+// -------------------------------------------------------
+function initLensFilter() {
+  const group = document.querySelector('[data-lens-filter]');
+  if (!group) return;
+  const cards = Array.from(document.querySelectorAll('.articles-grid .article-card-link'));
+  group.addEventListener('click', e => {
+    const btn = e.target.closest('[data-lens]');
+    if (!btn) return;
+    const lens = btn.dataset.lens.toLowerCase();
+    group.querySelectorAll('[data-lens]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    cards.forEach(card => {
+      const cat = (card.querySelector('.article-card__category')?.textContent || '').trim().toLowerCase();
+      card.classList.toggle('is-hidden', lens !== 'all' && cat !== lens);
+    });
+  });
+}
+
+// -------------------------------------------------------
 // INIT — inject components and run inits
 // -------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
@@ -238,4 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initScrollReveal();
   initScrollHeader();
+  initInkHeader();
+  initReadProgress();
+  initLensFilter();
 });
