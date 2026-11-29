@@ -17,17 +17,17 @@
     5. Optionally link the card to a full article HTML page
     ===================================================== -->
   <title>Thinking — Chris Upstone</title>
-  <meta name="description" content="Perspectives on telecommunications, infrastructure, AI data centres, energy transition, and governance in capital-intensive industries.">
+  <meta name="description" content="Articles by Chris Upstone on AI data centres, private networks and OT cyber governance, written for operators, directors and investors.">
 
   <meta property="og:title" content="Thinking — Chris Upstone">
-  <meta property="og:description" content="Perspectives on infrastructure, networks, capital, and governance from an operator-investor.">
+  <meta property="og:description" content="Articles on AI infrastructure, private networks and OT cyber governance, written for operators, directors and investors.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chrisupstone.me/thinking.html">
-  <meta property="og:image" content="https://chrisupstone.me/assets/images/hero-infrastructure.png">
+  <meta property="og:image" content="https://chrisupstone.me/assets/images/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Thinking — Chris Upstone">
-  <meta name="twitter:description" content="Perspectives on infrastructure, networks, capital, and governance from an operator-investor.">
-  <meta name="twitter:image" content="https://chrisupstone.me/assets/images/hero-infrastructure.png">
+  <meta name="twitter:description" content="Articles on AI infrastructure, private networks and OT cyber governance, written for operators, directors and investors.">
+  <meta name="twitter:image" content="https://chrisupstone.me/assets/images/og-card.jpg">
 
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
 
@@ -49,7 +49,7 @@
         <div class="container">
           <p class="page-hero__label">Thinking</p>
           <h1 class="page-hero__title">Three lenses on infrastructure, networks and capital.</h1>
-          <p class="page-hero__desc">I approach complex industries from three perspectives — as an operator who runs businesses, a director who governs risk, and an investor who allocates capital. These articles apply each lens to the themes I spend most time thinking about: AI-enabled infrastructure, private networks, and energy transition.</p>
+          <p class="page-hero__desc">I write from three angles: as an operator who runs businesses, as a director who oversees risk, and as an investor deciding where capital should go. The topics are the ones I spend most of my working time on, mainly AI infrastructure, private networks and OT cyber risk.</p>
         </div>
       </section>
 
@@ -59,26 +59,17 @@
       <section class="section section--alt" style="padding-bottom: var(--space-8);">
         <div class="container">
           <div class="skills-grid" style="margin-top: 0;">
-            <div class="skill-card reveal" style="text-align: center;">
-              <div class="skill-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
-              </div>
+            <div class="skill-card reveal">
               <h3 class="skill-card__title">Operator</h3>
-              <p class="skill-card__desc">Operations thought leadership for CEOs and CxOs running capital-intensive businesses. The decisions that shape production, capability, and cost.</p>
+              <p class="skill-card__desc">Written for CEOs and executives running capital-intensive businesses, about the decisions that affect production, capability and cost.</p>
             </div>
-            <div class="skill-card reveal reveal--delay-1" style="text-align: center;">
-              <div class="skill-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
+            <div class="skill-card reveal reveal--delay-1">
               <h3 class="skill-card__title">Director</h3>
-              <p class="skill-card__desc">Boardroom governance thought leadership for directors overseeing risk, capital, and strategy in complex, capital-intensive environments.</p>
+              <p class="skill-card__desc">Written for directors, about how boards should oversee risk, capital and strategy in complex operations.</p>
             </div>
-            <div class="skill-card reveal reveal--delay-2" style="text-align: center;">
-              <div class="skill-card__icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-              </div>
+            <div class="skill-card reveal reveal--delay-2">
               <h3 class="skill-card__title">Investor</h3>
-              <p class="skill-card__desc">Investor thought leadership on where long-duration value is being created. The capital allocation thesis behind structural infrastructure shifts.</p>
+              <p class="skill-card__desc">Written for investors, about where long-term value is being created as infrastructure changes, and why.</p>
             </div>
           </div>
         </div>
@@ -95,11 +86,11 @@
         <div class="container">
 
           <!-- LENS FILTER (static, update if needed) -->
-          <div style="display: flex; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-10);" role="navigation" aria-label="Article lenses">
-            <span class="role-chip" style="cursor: default; background: var(--color-primary-subtle); border-color: var(--color-primary); color: var(--color-primary);">All</span>
-            <span class="role-chip" style="cursor: default;">Operator</span>
-            <span class="role-chip" style="cursor: default;">Director</span>
-            <span class="role-chip" style="cursor: default;">Investor</span>
+          <div class="lens-filter" role="group" aria-label="Filter articles by lens" data-lens-filter>
+            <button type="button" class="lens-chip" data-lens="all" aria-pressed="true">All</button>
+            <button type="button" class="lens-chip" data-lens="Operator" aria-pressed="false">Operator</button>
+            <button type="button" class="lens-chip" data-lens="Director" aria-pressed="false">Director</button>
+            <button type="button" class="lens-chip" data-lens="Investor" aria-pressed="false">Investor</button>
           </div>
 
           <div class="articles-grid">
@@ -110,14 +101,14 @@
             <a href="articles/ai-data-centres-australia.html" class="article-card-link">
             <article class="article-card reveal">
               <div class="article-card__image">
-                <img src="./assets/images/thinking-datacentre.png" alt="Data centre rows in a dark facility" loading="lazy">
+                <img src="./assets/images/thinking-datacentre.jpg" alt="Data centre rows in a dark facility" loading="lazy">
               </div>
               <div class="article-card__body">
                 <!-- EDIT CATEGORY, TITLE, EXCERPT BELOW -->
                 <span class="article-card__category">Investor</span>
-                <h2 class="article-card__title">AI Data Centres in Australia: The Sovereign Capability Imperative</h2>
+                <h2 class="article-card__title">AI Data Centres in Australia: Hosting Isn't Sovereignty</h2>
                 <p class="article-card__excerpt">
-                  Why Australia's data centre shortfall is a sovereignty question, not just an infrastructure question — and where the long-duration investment value sits for investors. The buildings are on our soil. The chips, the models, and the decisions are not.
+                  Australia is hosting the AI build-out, but most of the compute inside it is foreign-owned. Why that matters, and where I think the long-duration value sits for investors.
                 </p>
               </div>
               <div class="article-card__footer">
@@ -134,13 +125,13 @@
             <a href="articles/private-networks-capital-allocation.html" class="article-card-link">
             <article class="article-card reveal reveal--delay-1">
               <div class="article-card__image">
-                <img src="./assets/images/thinking-privatenetworks.png" alt="Industrial wireless equipment at a mining port" loading="lazy">
+                <img src="./assets/images/thinking-privatenetworks.jpg" alt="Industrial wireless equipment at a mining port" loading="lazy">
               </div>
               <div class="article-card__body">
                 <span class="article-card__category">Operator</span>
                 <h2 class="article-card__title">Private Networks and Industrial Infrastructure: A Capital Allocation Lens</h2>
                 <p class="article-card__excerpt">
-                  Why private networks are a new class of operational infrastructure — and how CEOs and CxOs should think about the deployment decision. The convergence of OT, IT and connectivity is reshaping how resources businesses manage risk and create long-term value.
+                  Private networks have become production infrastructure on mine sites and plants. How executives should think about funding, running and contracting for them.
                 </p>
               </div>
               <div class="article-card__footer">
@@ -156,13 +147,13 @@
             <a href="articles/ai-ot-cyber-security-governance.html" class="article-card-link">
             <article class="article-card reveal reveal--delay-2">
               <div class="article-card__image">
-                <img src="./assets/images/thinking-energytransition.png" alt="Industrial control systems and digital infrastructure" loading="lazy">
+                <img src="./assets/images/thinking-energytransition.jpg" alt="Industrial control systems and digital infrastructure" loading="lazy">
               </div>
               <div class="article-card__body">
                 <span class="article-card__category">Director</span>
-                <h2 class="article-card__title">AI, OT Cyber Security and the Boardroom Governance Imperative</h2>
+                <h2 class="article-card__title">AI, OT Cyber Security and Why Boards Need a Dedicated Committee</h2>
                 <p class="article-card__excerpt">
-                  Why AI's impact on operational technology cyber risk demands a dedicated board sub-committee — and what directors in heavy industry need to understand about governing cyber risk when the consequences are physical, not financial.
+                  AI has changed OT cyber risk faster than board structures have kept up. Why I think boards in heavy industry need a dedicated AI and cyber sub-committee, and what it should be asking.
                 </p>
               </div>
               <div class="article-card__footer">
@@ -193,7 +184,7 @@
           <p class="section__label reveal">Stay connected</p>
           <h2 class="section__title reveal reveal--delay-1">Connect on LinkedIn for updates</h2>
           <p style="font-size: var(--text-base); color: var(--color-text-muted); line-height: 1.75; max-width: 56ch; margin-bottom: var(--space-8);" class="reveal reveal--delay-2">
-            I share perspectives on infrastructure investment, telecommunications, and board governance through LinkedIn. Follow to receive updates when new articles and memos are published.
+            I share new articles and shorter thoughts on LinkedIn, mostly on telecommunications, infrastructure and governance. Follow me there to see them when they're published.
           </p>
           <a href="https://www.linkedin.com/in/cupstone" target="_blank" rel="noopener noreferrer" class="contact-channel reveal reveal--delay-3" style="max-width: 360px;">
             <div class="contact-channel__icon" aria-hidden="true">
