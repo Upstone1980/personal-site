@@ -16,9 +16,9 @@ Building a thought leadership content library for chrisupstone.me, structured ar
 
 | # | Title | Lens | Status | File |
 |---|-------|------|--------|------|
-| 1 | AI Data Centres in Australia: The Sovereign Capability Imperative | Investor | ✅ Published | `articles/ai-data-centres-australia.html` |
+| 1 | AI Data Centres in Australia: Hosting Isn't Sovereignty | Investor | ✅ Published | `articles/ai-data-centres-australia.html` |
 | 2 | Private Networks and Industrial Infrastructure: A Capital Allocation Lens | Operator | ✅ Published | `articles/private-networks-capital-allocation.html` |
-| 3 | AI, OT Cyber Security and the Boardroom Governance Imperative | Director | ✅ Published | `articles/ai-ot-cyber-security-governance.html` |
+| 3 | AI, OT Cyber Security and Why Boards Need a Dedicated Committee | Director | ✅ Published | `articles/ai-ot-cyber-security-governance.html` |
 
 ### What's Done
 

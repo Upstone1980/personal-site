@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://chrisupstone.me/articles/ai-ot-cyber-security-governance.html">
-  <title>AI, OT Cyber Security and the Boardroom Governance Imperative — Chris Upstone</title>
-  <meta name="description" content="Why AI's impact on operational technology cyber risk demands a dedicated board sub-committee — and what directors in heavy industry need to understand about governing cyber risk when the consequences are physical.">
+  <title>AI, OT Cyber Security and Why Boards Need a Dedicated Committee — Chris Upstone</title>
+  <meta name="description" content="AI has changed OT cyber risk faster than board structures have kept up. Why I think boards in heavy industry need a dedicated AI and cyber sub-committee, and what it should be asking.">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="AI, OT Cyber Security and the Boardroom Governance Imperative">
-  <meta property="og:description" content="Why AI's impact on operational technology cyber risk demands a dedicated board sub-committee — and what directors in heavy industry need to understand about governing cyber risk when the consequences are physical.">
+  <meta property="og:title" content="AI, OT Cyber Security and Why Boards Need a Dedicated Committee">
+  <meta property="og:description" content="AI has changed OT cyber risk faster than board structures have kept up. Why I think boards in heavy industry need a dedicated AI and cyber sub-committee, and what it should be asking.">
   <meta property="og:image" content="https://chrisupstone.me/assets/images/thinking-energytransition.jpg">
   <meta property="og:url" content="https://chrisupstone.me/articles/ai-ot-cyber-security-governance.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI, OT Cyber Security and the Boardroom Governance Imperative">
-  <meta name="twitter:description" content="Why AI's impact on operational technology cyber risk demands a dedicated board sub-committee.">
+  <meta name="twitter:title" content="AI, OT Cyber Security and Why Boards Need a Dedicated Committee">
+  <meta name="twitter:description" content="AI has changed OT cyber risk faster than board structures have kept up. Why I think boards in heavy industry need a dedicated AI and cyber sub-committee, and what it should be asking.">
   <meta name="twitter:image" content="https://chrisupstone.me/assets/images/thinking-energytransition.jpg">
 
   <!-- Structured data (Article) -->
@@ -21,14 +21,14 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "AI, OT Cyber Security and the Boardroom Governance Imperative",
-    "description": "Why AI's impact on operational technology cyber risk demands a dedicated board sub-committee — and what directors in heavy industry need to understand about governing cyber risk when the consequences are physical.",
+    "headline": "AI, OT Cyber Security and Why Boards Need a Dedicated Committee",
+    "description": "AI has changed OT cyber risk faster than board structures have kept up. Why I think boards in heavy industry need a dedicated AI and cyber sub-committee, and what it should be asking.",
     "image": "https://chrisupstone.me/assets/images/thinking-energytransition.jpg",
     "url": "https://chrisupstone.me/articles/ai-ot-cyber-security-governance.html",
     "datePublished": "2026-10-11",
     "dateModified": "2026-10-11",
     "articleSection": "Cyber Security",
-    "wordCount": 1500,
+    "wordCount": 1614,
     "timeRequired": "PT6M",
     "author": {
       "@type": "Person",
@@ -72,7 +72,7 @@
               All articles
             </a>
             <span class="article-view__category">Cyber Security</span>
-            <h1 class="article-view__title">AI, OT Cyber Security and the Boardroom Governance Imperative</h1>
+            <h1 class="article-view__title">AI, OT Cyber Security and Why Boards Need a Dedicated Committee</h1>
             <div class="article-view__meta">
               <span>Chris Upstone</span>
               <span>October 2026</span>
@@ -87,91 +87,95 @@
           <div class="article-view__body">
 
             <p class="article-view__lede">
-              The air gap is gone. AI is weaponising the attack surface faster than most boards can monitor it. In capital-intensive industries, the consequences of an OT cyber incident are not measured in data loss but in production shutdowns, safety events, and environmental damage. Most boards are not structured to govern this risk. They need to be.
+              For a long time the control systems running mines, plants and utilities sat behind an air gap. That separation has mostly disappeared, and AI is now widening the attack surface faster than most boards can keep track of. In capital-intensive industries an OT cyber incident shows up as a production shutdown, a safety event or environmental damage. Very few boards are set up to govern that kind of risk, and I think they need to be.
             </p>
 
             <h2>The threat has changed</h2>
 
             <p>
-              For decades, operational technology, the systems that control physical processes in mining, oil and gas, manufacturing, and utilities, sat behind an air gap. OT networks were isolated from corporate IT and the internet. Security meant physical access control, not firewalls.
+              For decades, operational technology (the systems that control physical processes in mining, oil and gas, manufacturing and utilities) was kept apart from corporate IT and the internet. Security mostly meant controlling who could physically get to the equipment.
             </p>
 
             <p>
-              That world no longer exists. Autonomous haul trucks communicate over private 4G and 5G networks. Grid operators monitor SCADA systems that control power flow to millions of customers. Water utilities manage treatment plants and distribution networks through connected PLCs. Manufacturers run production lines where robotic systems, sensors, and industrial control systems are linked to enterprise networks and cloud platforms. Predictive maintenance platforms pull real-time sensor data into cloud analytics. Remote operations centres control equipment thousands of kilometres away. AI systems trained on operational data make decisions that directly affect physical processes. The IT/OT convergence that enables these capabilities has dissolved the air gap and created an attack surface that traditional industrial security was never designed to defend.
+              Look at the same industries now. Autonomous haul trucks talk over private 4G and 5G networks. Grid operators watch SCADA systems that control power to millions of customers. Water utilities run treatment plants and distribution networks through connected PLCs, and manufacturers link robotics, sensors and control systems straight into enterprise networks and cloud platforms. Predictive maintenance tools pull live sensor data into cloud analytics, remote operations centres run equipment thousands of kilometres away, and AI trained on operational data makes decisions that move physical plant. The IT/OT convergence behind all of this has created an attack surface that traditional industrial security was never designed for.
             </p>
 
             <p>
-              AI is amplifying both sides of the equation. On the defensive side, AI-powered behavioural analytics can detect anomalous commands across industrial networks in sub-millisecond timeframes, compressing incident detection from weeks to days. On the offensive side, AI is a far more dangerous accelerant. AI models can now autonomously discover zero-day vulnerabilities across operating systems with a 72% exploit success rate. Time-to-exploit has collapsed from 2.3 years in 2018 to under one day in 2026. AI is generating attack paths in OT environments that, in the words of one industry expert, are "borderline beyond our typical comprehension." The threat is no longer a lone attacker with a laptop. It is an AI system that can map your control loops, exfiltrate your configuration files, and learn how your physical processes operate well enough to disrupt them.
+              AI helps both sides, though not equally. Defenders can use AI-driven behavioural analytics to spot anomalous commands on industrial networks in sub-millisecond timeframes, which cuts incident detection from weeks to days. Attackers get more out of it. AI models can now find zero-day vulnerabilities across operating systems on their own, with a 72% exploit success rate, and time-to-exploit has fallen from 2.3 years in 2018 to under a day in 2026. One industry expert described the attack paths AI is generating in OT environments as "borderline beyond our typical comprehension." The threat to plan for today is an AI system that can map your control loops, take your configuration files and learn your physical processes well enough to disrupt them. A lone attacker on a laptop is a much smaller worry by comparison.
             </p>
 
             <h2>Why OT is different</h2>
 
             <p>
-              When a bank's AI model makes a poor credit decision, the consequence is a bad loan. When a grid operator's SCADA system is compromised, the consequence can be a regional blackout affecting hospitals, water treatment plants, and emergency services. When an autonomous haul truck's control system is attacked, the consequence can be a collision involving a 300-tonne vehicle with no operator in the cab to intervene. When a manufacturing plant's PLCs are overridden, the consequence can be a production line running beyond safe pressure limits. The stakes in OT cyber are qualitatively different from enterprise IT, and most board governance frameworks have not caught up.
+              A bad credit decision by a bank's AI model costs the bank a bad loan. Compromise a grid operator's SCADA system and you can get a regional blackout that takes out hospitals, water treatment and emergency services. An attack on an autonomous haul truck's control system can mean a collision involving a 300-tonne vehicle with nobody in the cab to step in. Override a manufacturing plant's PLCs and a line can run past safe pressure limits. These are a different order of consequence from enterprise IT, and most board governance frameworks haven't caught up.
             </p>
 
             <p>
-              The numbers are moving fast. Industrial organisations experienced over 2,000 ransomware attacks in a 12-month period, more than any other sector, every single month. The industrial sector accounted for nearly 30% of all ransomware activity, with capital goods manufacturers, machinery, and construction and engineering among the most targeted sub-sectors. A single OT breach in a heavy industry operation now averages $14.2 million when production downtime, equipment damage, and regulatory penalties are factored in. And the broadest-reaching cyber events are third-party breaches of shared software platforms that entire industries depend on. When a major ERP provider to the resources sector was compromised, the operational impact rippled across multiple companies because the systems that manage diesel deliveries, chemical supplies, and production scheduling went down with it. When a widely used IT management platform was breached, it opened a backdoor into thousands of organisations across energy, manufacturing, and utilities simultaneously. Your exposure is not just your own systems. It is the shared infrastructure your industry runs on.
+              The numbers are moving quickly. Industrial organisations suffered more than 2,000 ransomware attacks in a 12-month period, more than any other sector in every one of those months. Industry accounted for nearly 30% of all ransomware activity, with capital goods manufacturers, machinery, and construction and engineering among the most targeted. A single OT breach in heavy industry now costs an average of $14.2 million once downtime, equipment damage and regulatory penalties are counted.
             </p>
 
             <p>
-              This is the governance challenge. The risk lives in your vendor ecosystem, your supply chain, and the interconnected operational platforms your production depends on. A board that limits its cyber oversight to "are we secure?" is asking the wrong question. The right question is whether the board understands the full extent of its exposure, and whether that exposure is being governed at the level it demands.
+              The incidents with the widest reach have been third-party breaches of software platforms that whole industries rely on. When a major ERP provider to the resources sector was compromised, the impact spread across several companies at once, because the systems managing diesel deliveries, chemical supplies and production scheduling all went down together. When a widely used IT management platform was breached, attackers got a way into thousands of organisations across energy, manufacturing and utilities at the same time. A company's exposure includes the shared infrastructure its industry runs on, and its own security team controls very little of that.
+            </p>
+
+            <p>
+              That's the governance problem. The risk sits in the vendor ecosystem, the supply chain and the connected operational platforms production depends on. A board that asks "are we secure?" won't learn much from the answer. A more useful question is whether the board understands the full extent of its exposure, and whether that exposure is being governed as seriously as it should be.
             </p>
 
             <h2>The governance gap</h2>
 
             <p>
-              In most boards, cyber risk oversight sits with the audit committee. This is a legacy of the days when cyber was an IT compliance issue: data privacy, breach notification, regulatory reporting. The audit committee was the natural home because the risk was framed in financial and compliance terms.
+              On most boards, cyber oversight sits with the audit committee. That made sense when cyber was treated as an IT compliance matter covering data privacy, breach notification and regulatory reporting, and the risk was framed in financial and compliance terms.
             </p>
 
             <p>
-              That framing is no longer adequate. When a cyber incident can shut down a power station, halt a production line, contaminate a water supply, or trigger an environmental event, the risk has moved from a compliance category to a strategic and operational one. The NACD's 2026 Director's Handbook on Cyber-Risk Oversight is explicit: "Cybersecurity has evolved from a peripheral technology issue into a central pillar of corporate governance and a core element of fulfilling the board's fiduciary duties." The World Economic Forum identifies AI as the most significant driver of changes in cybersecurity. Yet only 40% of Fortune 100 companies have assigned AI oversight to a board-level committee, and most of those have parked it with the audit committee, where the disclosures tend to be thinner than when oversight sits with a dedicated technology or risk committee.
+              It doesn't fit any more. Once a cyber incident can shut down a power station, stop a production line, contaminate a water supply or cause an environmental event, it's a strategic and operational risk. The NACD's 2026 Director's Handbook on Cyber-Risk Oversight says so directly: "Cybersecurity has evolved from a peripheral technology issue into a central pillar of corporate governance and a core element of fulfilling the board's fiduciary duties." The World Economic Forum identifies AI as the biggest driver of change in cybersecurity. Even so, only 40% of Fortune 100 companies have given AI oversight to a board-level committee, and most of those have put it with the audit committee, where the disclosures tend to be thinner than when a dedicated technology or risk committee holds it.
             </p>
 
             <p>
-              The audit committee is already carrying financial reporting, internal controls, external audit, and regulatory compliance. Adding AI-enabled OT cyber risk to that agenda is overload. The consequence is that cyber risk gets briefed but not governed. The board hears a CISO presentation, notes the threat landscape, and moves to the next agenda item. Scenarios go untested. Capital allocation goes unchallenged. Escalation protocols go unrehearsed. The minutes reflect a briefing, not deliberation, and under the Delaware Caremark line of cases, that distinction matters for director liability.
+              Audit committees already carry financial reporting, internal controls, external audit and regulatory compliance. Add AI-enabled OT cyber risk to that load and it ends up being briefed rather than governed. The board hears the CISO's presentation, notes the threats and moves to the next item. Scenarios don't get tested, and nobody rehearses how an incident would be escalated. The minutes record a briefing rather than a deliberation, and under the Delaware Caremark line of cases that difference matters for director liability.
             </p>
 
-            <h2>The case for a dedicated AI and Cyber Security sub-committee</h2>
+            <h2>The case for a dedicated AI and cyber sub-committee</h2>
 
             <p>
-              Boards in capital-intensive industries should establish a dedicated AI and Cyber Security sub-committee, or at minimum, a formalised cyber oversight structure with a defined charter, meeting cadence, and escalation protocol that operates independently of the audit committee's compliance agenda.
-            </p>
-
-            <p>
-              The sub-committee should have three core responsibilities. First, strategic risk oversight: understanding the company's cyber risk profile as a business continuity and safety issue, with a focus on OT environments where the consequences are physical. Second, AI governance: overseeing how AI is deployed in the business, both the operational AI that controls physical equipment and the enterprise AI that employees are already using, often without oversight. Third, third-party and supply chain risk: ensuring the cyber posture of critical vendors, equipment manufacturers, and technology providers is assessed, monitored, and contracted for. The broadest cyber events in heavy industry have come through third parties, not direct attacks.
+              My view is that boards in capital-intensive industries should set up a dedicated AI and Cyber Security sub-committee. At a minimum they need a formal cyber oversight structure with its own charter, meeting cadence and escalation protocol, separate from the audit committee's compliance agenda.
             </p>
 
             <p>
-              The sub-committee needs the right composition. This does not mean every director must be a cyber expert. 86% of Fortune 100 companies now cite cybersecurity as an area of expertise they seek on the board, but expertise at the board level means the ability to ask the right questions and challenge management, not to configure a firewall. The sub-committee should have access to independent expertise, external advisors who can provide technical and strategic evaluations of the company's posture, threat modelling, and incident response readiness. The NACD is clear: even with qualified in-house staff, "cyber risk evolves faster than many organisations can track internally."
+              The committee's first job is strategic risk oversight, which means treating the company's cyber risk profile as a business continuity and safety issue and paying particular attention to OT, where the consequences are physical. The second is AI governance. That covers the operational AI controlling physical equipment, and also the enterprise AI that employees are already using, often without anyone overseeing it. Third-party and supply chain risk belongs with this committee too, because the biggest cyber events in heavy industry have come through vendors rather than direct attacks. It should make sure the cyber posture of critical vendors, equipment makers and technology providers is assessed, monitored and written into contracts.
+            </p>
+
+            <p>
+              Composition matters, but that doesn't mean every director has to be a cyber expert. 86% of Fortune 100 companies now list cybersecurity as an expertise they look for on the board. At board level, expertise means being able to ask good questions and push back on management; nobody needs a director who can configure a firewall. The committee should also have access to independent external advisers who can assess the company's posture, threat modelling and incident response readiness. As the NACD puts it, even with capable in-house staff, "cyber risk evolves faster than many organisations can track internally."
             </p>
 
             <h2>What the sub-committee should be asking</h2>
 
             <p>
-              <strong>Do we have visibility over our OT environment?</strong> Industrial organisations with comprehensive OT visibility detect and contain ransomware in an average of five days, compared to the industry-wide average of 42 days. If the board cannot get a straight answer to "how many OT assets do we have, and which are exposed," the oversight gap starts there.
+              Start with visibility. Industrial organisations with comprehensive visibility of their OT environment detect and contain ransomware in an average of five days, against an industry average of 42. If the board can't get a straight answer to "how many OT assets do we have, and which ones are exposed?", that's where the oversight gap begins.
             </p>
 
             <p>
-              <strong>How is AI changing our risk profile, on both sides?</strong> AI is simultaneously improving defensive capabilities and accelerating offensive capabilities. The sub-committee should require management to report on how AI is being used defensively in the business, how AI is changing the threat landscape the business faces, and what the gap looks like between the two.
+              <strong>How is AI changing our risk profile?</strong> It's improving defence and speeding up attack at the same time. The committee should have management report on how the business is using AI defensively, how AI is changing the threats it faces, and how wide the gap between the two has become.
             </p>
 
             <p>
-              <strong>What is our third-party exposure, and who owns it?</strong> The broadest cyber events in heavy industry have come through shared software platforms and third-party providers, not direct attacks. The sub-committee should understand which vendors and suppliers represent single points of failure across the operation, and whether those relationships are governed by contracts that include cyber security standards, incident notification obligations, and the right to audit.
+              Third-party exposure needs a clear owner. The widest-reaching events have come through shared software platforms and outside providers, so the committee should know which vendors and suppliers are single points of failure for the operation. It should also know whether those relationships are covered by contracts with cyber security standards, incident notification obligations and a right to audit.
             </p>
 
             <p>
-              <strong>Have we stress-tested our incident response?</strong> Over half of Fortune 100 companies now disclose that their preparedness efforts include simulations and tabletop exercises. If the sub-committee has not run a scenario where an OT breach shuts down production for 11 days, which happened to a major resources operation in 2024, costing an estimated $180 million in lost output, or a scenario where a utility's grid management system is locked by ransomware during a summer demand peak, the board is governing on assumption, not evidence.
+              Finally, has incident response actually been tested? More than half of Fortune 100 companies now disclose that their preparedness includes simulations and tabletop exercises. In 2024 an OT breach shut down a major resources operation for 11 days, at an estimated cost of $180 million in lost output. If the committee hasn't run a scenario like that one, or one where ransomware locks a utility's grid management system during a summer demand peak, it's governing on assumptions.
             </p>
 
             <h2>The governance obligation</h2>
 
             <p>
-              The boards that treat cyber as an IT compliance issue, briefed quarterly by the CISO, noted in the minutes, filed under the audit committee, are governing the risk the way it looked five years ago. AI has collapsed the time between vulnerability and exploit. OT convergence has made the consequences physical. The regulatory net is tightening. The EU's NIS2 Directive classifies energy, mining, manufacturing, and utilities as critical infrastructure with 24-hour incident reporting and prescriptive OT security standards, and Australian obligations under the SOCI Act are moving in the same direction.
+              Boards that still treat cyber as IT compliance, with a quarterly CISO briefing filed under the audit committee, are governing the risk as it looked five years ago. Since then AI has collapsed the time between vulnerability and exploit, and OT convergence has made the consequences physical. Regulation is tightening as well. The EU's NIS2 Directive classes energy, mining, manufacturing and utilities as critical infrastructure, with 24-hour incident reporting and prescriptive OT security standards, and Australia's obligations under the SOCI Act are heading the same way.
             </p>
 
             <p>
-              A dedicated AI and Cyber Security sub-committee is the structural change that ensures the board has the focus, the expertise, and the time to govern a risk that is now central to the safety, continuity, and value of the business. The boards that make this change will not eliminate cyber risk. No governance structure can. But they will be the ones who can demonstrate, in the aftermath of an incident, that they oversaw the risk with the seriousness and structure it demanded. That is what fiduciary duty looks like in the age of AI-enabled OT risk.
+              A dedicated AI and Cyber Security sub-committee gives the board the focus, expertise and time to govern a risk that now goes to the safety, continuity and value of the business. It won't eliminate cyber risk, and no governance structure could. What it does give directors is the ability to show, after an incident, that they oversaw the risk with the structure and seriousness it called for. That's what fiduciary duty is going to be judged on.
             </p>
 
           </div>
@@ -181,7 +185,7 @@
             <div class="article-view__read-next-links">
               <a href="ai-data-centres-australia.html">
                 <span>Investor</span>
-                <strong>AI Data Centres in Australia: The Sovereign Capability Imperative</strong>
+                <strong>AI Data Centres in Australia: Hosting Isn't Sovereignty</strong>
               </a>
               <a href="private-networks-capital-allocation.html">
                 <span>Operator</span>
