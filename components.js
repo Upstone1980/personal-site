@@ -13,7 +13,6 @@
 const SITE = {
   name: "Chris Upstone",
   initials: "CU",
-  tagline: "Operator-Investor",
   email: "chris.upstone@iinet.net.au",
   linkedin: "https://www.linkedin.com/in/cupstone",
   location: "Perth, Western Australia",
@@ -79,10 +78,7 @@ function renderHeader() {
         <nav class="nav-inner" aria-label="Primary navigation">
           <a href="${basePath}index.html" class="nav-logo" aria-label="${SITE.name} — Home">
             ${logoMark()}
-            <span class="nav-logo__text">
-              ${SITE.name}
-              <span>${SITE.tagline}</span>
-            </span>
+            <span class="nav-logo__text">${SITE.name}</span>
           </a>
           <ul class="nav-links" role="list">
             ${navHTML}
