@@ -6,42 +6,42 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/about.html</loc>
+    <loc>https://chrisupstone.me/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/track-record.html</loc>
+    <loc>https://chrisupstone.me/track-record</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/board.html</loc>
+    <loc>https://chrisupstone.me/board</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/thinking.html</loc>
+    <loc>https://chrisupstone.me/thinking</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/contact.html</loc>
+    <loc>https://chrisupstone.me/contact</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/articles/ai-data-centres-australia.html</loc>
+    <loc>https://chrisupstone.me/articles/ai-data-centres-australia</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/articles/private-networks-capital-allocation.html</loc>
+    <loc>https://chrisupstone.me/articles/private-networks-capital-allocation</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://chrisupstone.me/articles/ai-ot-cyber-security-governance.html</loc>
+    <loc>https://chrisupstone.me/articles/ai-ot-cyber-security-governance</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
