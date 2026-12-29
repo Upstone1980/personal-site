@@ -76,7 +76,7 @@
   /* Text */
   --color-text:         #1a1916;
   --color-text-muted:   #6e6d6a;
-  --color-text-faint:   #b0aeaa;
+  --color-text-faint:   #66645f;
   --color-text-inverse: #f5f4f1;
 
   /* Primary — deep midnight navy */
@@ -123,8 +123,8 @@
   --color-divider:         #2a2b2d;
   --color-border:          #353638;
   --color-text:             #d4d3d0;
-  --color-text-muted:      #787775;
-  --color-text-faint:      #505050;
+  --color-text-muted:      #949390;
+  --color-text-faint:      #949390;
   --color-text-inverse:    #111213;
   --color-primary:          #6b90c4;
   --color-primary-hover:   #5277a8;
@@ -153,8 +153,8 @@
     --color-divider:         #2a2b2d;
     --color-border:          #353638;
     --color-text:             #d4d3d0;
-    --color-text-muted:      #787775;
-    --color-text-faint:      #505050;
+    --color-text-muted:      #949390;
+    --color-text-faint:      #949390;
     --color-text-inverse:    #111213;
     --color-primary:          #6b90c4;
     --color-primary-hover:   #5277a8;
@@ -526,6 +526,12 @@
 }
 
 .footer-col ul li a:hover { color: var(--color-brass); }
+
+.footer-links a {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
 
 .footer-bottom {
   display: flex;
@@ -1780,7 +1786,7 @@
 /* -----------------------------------------------
    SCROLL REVEAL ANIMATION
    ----------------------------------------------- */
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(16px);
   transition:
@@ -1788,7 +1794,7 @@
     transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.reveal.visible {
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -2353,3 +2359,38 @@
 .cta-link[download] svg { transition: transform var(--transition-fast); }
 .cta-link[download]:hover { gap: var(--space-2); }
 .cta-link[download]:hover svg { transform: translateY(2px); }
+
+
+/* -----------------------------------------------
+   PRINT STYLES
+   ----------------------------------------------- */
+@media print {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+
+/* -----------------------------------------------
+   320PX OVERFLOW FIXES
+   ----------------------------------------------- */
+@media (max-width: 360px) {
+  .skills-grid,
+  .articles-grid,
+  .articles-grid--feature {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .skill-card,
+  .article-card,
+  .article-card-link {
+    min-width: 0;
+  }
+  .contact-channel {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .nav-inner {
+    gap: var(--space-1);
+  }
+}
