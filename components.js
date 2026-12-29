@@ -23,12 +23,12 @@ const SITE = {
 // NAVIGATION — edit page labels and hrefs here
 // -------------------------------------------------------
 const navLinks = [
-  { label: "Home",             href: "index.html" },
-  { label: "About",            href: "about.html" },
-  { label: "Track Record",     href: "track-record.html" },
-  { label: "Board & Governance", href: "board.html" },
-  { label: "Thinking",         href: "thinking.html" },
-  { label: "Contact",          href: "contact.html" }
+  { label: "Home",             href: "index" },
+  { label: "About",            href: "about" },
+  { label: "Track Record",     href: "track-record" },
+  { label: "Board & Governance", href: "board" },
+  { label: "Thinking",         href: "thinking" },
+  { label: "Contact",          href: "contact" }
 ];
 
 // -------------------------------------------------------
@@ -60,7 +60,7 @@ function themeToggleIcon(theme) {
 // RENDER HEADER
 // -------------------------------------------------------
 function renderHeader() {
-  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPage = window.location.pathname.split('/').pop() || 'index';
   const basePath = window.location.pathname.split('/').filter(Boolean).length > 1 ? '../' : '';
   const navHTML = navLinks.map(link => {
     const isActive = currentPage === link.href ? ' class="active"' : '';
@@ -76,7 +76,7 @@ function renderHeader() {
     <header class="site-header" role="banner">
       <div class="container">
         <nav class="nav-inner" aria-label="Primary navigation">
-          <a href="${basePath}index.html" class="nav-logo" aria-label="${SITE.name} — Home">
+          <a href="${basePath}index" class="nav-logo" aria-label="${SITE.name} — Home">
             ${logoMark()}
             <span class="nav-logo__text">${SITE.name}</span>
           </a>
@@ -105,17 +105,17 @@ function renderHeader() {
 // -------------------------------------------------------
 function renderFooter() {
   const basePath = window.location.pathname.split('/').filter(Boolean).length > 1 ? '../' : '';
-  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPage = window.location.pathname.split('/').pop() || 'index';
   const arrow = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`;
   // Sign-off block — hidden on the contact page, where it would repeat itself
-  const cta = currentPage === 'contact.html' ? '' : `
+  const cta = currentPage === 'contact' ? '' : `
         <div class="footer-cta">
           <div>
             <p class="footer-cta__kicker">Board &amp; advisory</p>
             <p class="footer-cta__line">If there's alignment, <em>I'm happy to talk.</em></p>
           </div>
           <div class="footer-cta__actions">
-            <a href="${basePath}contact.html" class="btn btn--brass">Get in touch ${arrow}</a>
+            <a href="${basePath}contact" class="btn btn--brass">Get in touch ${arrow}</a>
             <a href="mailto:${SITE.email}" class="footer-cta__email">${SITE.email}</a>
           </div>
         </div>`;
